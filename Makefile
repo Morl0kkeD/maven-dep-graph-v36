@@ -4,7 +4,7 @@ install:
 	python -m pip install -r requirements.txt
 
 run:
-	python -m depgraph --help
+	python -m src.depgraph --help
 
 test:
 	python -m pytest tests -v

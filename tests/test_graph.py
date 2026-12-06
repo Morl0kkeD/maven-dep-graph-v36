@@ -5,7 +5,6 @@ from pathlib import Path
 from depgraph.graph import build_graph
 from depgraph.testrepo import load_test_graph
 
-# Вычисляем абсолютный путь к папке fixtures
 FIXTURES_DIR = Path(__file__).parent / "fixtures"
 
 

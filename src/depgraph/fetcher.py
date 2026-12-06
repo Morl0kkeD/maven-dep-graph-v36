@@ -17,7 +17,7 @@ def build_pom_url(
 def fetch_pom(url: str) -> str:
     """Скачать pom.xml по URL и вернуть его как строку."""
     try:
-        with urllib.request.urlopen(url) as response:
+        with urllib.request.urlopen(url, timeout=20) as response:
             return response.read().decode("utf-8")
     except HTTPError as exc:
         raise ValueError(f"Не удалось скачать POM: {url}") from exc

@@ -17,3 +17,5 @@ class Config:
     show_graph: bool = False
     show_load_order: bool = False
     render: str = ""
+    plantuml: str = ""
+    no_open: bool = False

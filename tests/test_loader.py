@@ -34,3 +34,12 @@ def test_load_order_diamond() -> None:
     order = load_order(graph)
     assert order[0] == "D"
     assert order[-1] == "A"
+
+
+def test_load_order_cycle():
+    """Цикл не имеет топологического порядка."""
+    import pytest
+
+    graph = build_graph("A", 10, "", get_fetch_fn("cycle.txt"))
+    with pytest.raises(ValueError, match="Цикл"):
+        load_order(graph)
